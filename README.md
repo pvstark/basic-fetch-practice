@@ -1,0 +1,1 @@
+This project fetches data to populate user cards with their names, company names, and time they've been employed. It can fetch all user data, filter for only the users who have been employed for more than ten years, or reset the application, clearing all user cards from the page.
