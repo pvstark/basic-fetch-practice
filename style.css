@@ -1,0 +1,38 @@
+.container{
+    display: grid;
+    
+}
+
+.item{
+    max-width: 60%;
+    align-self: center;
+    justify-self: center;
+    
+}
+
+header{
+    background-color: darkslategrey;
+    color: rgb(243, 243, 243);
+    text-align: center;
+    border-width: 5px;
+    border-color: black;
+    padding: 1%;
+}
+
+body{
+    background-color: aquamarine;
+}
+
+.userCard{
+    background-color: lavender;
+    padding: 2%;
+    margin: 1%;
+
+}
+
+@media (max-width: 768px) { 
+    .userCard{
+        padding: 5%;
+        justify-self: center;
+    }
+}
