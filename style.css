@@ -20,19 +20,35 @@ header{
 }
 
 body{
-    background-color: aquamarine;
+    background-color: rgb(39, 44, 42);
 }
 
 .userCard{
     background-color: lavender;
     padding: 2%;
     margin: 1%;
-
+    border-radius: 10px;
 }
 
-@media (max-width: 768px) { 
-    .userCard{
-        padding: 5%;
-        justify-self: center;
+#cardDisplay{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 481px) { 
+    #cardDisplay{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 482px) and (max-width: 768px){
+    #cardDisplay{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px){
+    #cardDisplay{
+        grid-template-columns: 1fr 1fr 1fr;
     }
 }
